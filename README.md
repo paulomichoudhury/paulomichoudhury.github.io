@@ -56,3 +56,18 @@ The website is designed to work like this:
 Google search -> PsychExcel website -> Stan Starter Kit -> email capture / free resources / paid offers
 
 Instagram and TikTok can continue linking directly to Stan Store.
+
+## Adding new resources later
+
+This site is designed to grow.
+
+When a new resource is ready, for example a Paper 3 guide:
+
+1. Add or update the relevant HTML page.
+2. Add the new page to the navigation if needed.
+3. Add the resource to the homepage and free-resource library.
+4. Point the CTA button to the correct Stan Store page.
+5. Upload only the changed files to the same GitHub repository.
+6. GitHub Pages republishes the site automatically.
+
+There is no need to create a new website or new GitHub repository for each resource.
