@@ -1,73 +1,39 @@
-# PsychExcel IB Psychology 2027 website
+# PsychExcel Website V2 — final build
 
-This is a static website. It does not need paid hosting or a database.
+This folder is a static GitHub Pages website for **learnpsychexcel.com**.
 
-## What is included
+## Connected live links
+- Starter Library opt-in: https://paulomi-pchoudhury.systeme.io/25ccc1dc
+- Existing student login: https://paulomi-pchoudhury.systeme.io/school/course/starter-library
+- Paid Resource Store: https://paulomi-pchoudhury.systeme.io/psychexcel-resources
+- Contact email: hello@learnpsychexcel.com
 
-- Home page
+## What is built
+- streamlined homepage and navigation
+- Learn hub
 - 2027 syllabus hub
-- Six concepts page
-- Paper 1 hub
-- Paper 2 hub
-- Internal Assessment hub
-- Free resource library
-- About Paulomi
-- Tutoring / PsychExcel Accelerator page
-- Responsive mobile navigation
-- SEO page titles and descriptions
-- Public Google Drive resource links
+- Paper 1, Paper 2, Paper 3 HL and IA hubs
+- six-concept hub based on existing PsychExcel concept-card resources
+- Free Starter Library directory
+- individual search-friendly landing pages for existing PsychExcel resources
+- Paid Resources page linked to Systeme
+- Accelerator page using direct email rather than the old Stan interest-form dependency
+- About page + authentic testimonial excerpts
+- canonical URLs, Open Graph image, structured data, robots.txt and sitemap.xml
+- mobile navigation and responsive layout
 
-## Publish free with GitHub Pages
+## Publish
+Upload the contents of this folder to the root of the GitHub Pages repository currently serving learnpsychexcel.com. Keep `CNAME` in the root.
 
-1. Create a free GitHub account if you do not already have one.
-2. Create a new PUBLIC repository. A simple name is `ib-psychology-2027`.
-3. Upload every file from this folder to the repository.
-4. In the repository, open **Settings > Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Choose branch **main** and folder **/(root)**, then save.
-7. GitHub will show the free website address after Pages is enabled.
+After deployment, submit `https://learnpsychexcel.com/sitemap.xml` in Google Search Console.
 
-Your address will look similar to:
-`https://YOUR-GITHUB-USERNAME.github.io/ib-psychology-2027/`
-
-## Important after publishing
-
-- Test every Google Drive download while signed out of Google.
-- Replace or add any personal tutoring/contact links you want.
-- Once you know the final website URL, add it to your Instagram, TikTok, Spires and other profiles.
-- Submit the final site to Google Search Console.
-- A custom domain is optional. The GitHub Pages address works without one.
-
-## Editing later
-
-All visible text is inside the `.html` files. The colours and visual design are in `styles.css`.
-
-No paid software, framework or hosting service is required.
+## Important
+The Accelerator page currently uses an email enquiry CTA because a replacement Systeme Accelerator form URL has not been supplied. When one exists, replace the `mailto:` link in `tutoring.html`.
 
 
-## Stan Store funnel
+## Editorial boundary
 
-The main free-resource destination is now:
+This build intentionally contains no independently written teaching/blog articles. Educational resource pages correspond only to existing PsychExcel resources. Core pages use neutral navigation/marketing copy. Any future teaching article should be written from, and checked against, a PsychExcel source resource before publication.
 
-https://stan.store/psychexceltutoring/p/psychexcelstarterkit
-
-The website is designed to work like this:
-
-Google search -> PsychExcel website -> Stan Starter Kit -> email capture / free resources / paid offers
-
-Instagram and TikTok can continue linking directly to Stan Store.
-
-## Adding new resources later
-
-This site is designed to grow.
-
-When a new resource is ready, for example a Paper 3 guide:
-
-1. Add or update the relevant HTML page.
-2. Add the new page to the navigation if needed.
-3. Add the resource to the homepage and free-resource library.
-4. Point the CTA button to the correct Stan Store page.
-5. Upload only the changed files to the same GitHub repository.
-6. GitHub Pages republishes the site automatically.
-
-There is no need to create a new website or new GitHub repository for each resource.
+## Social-media start page
+Use `https://learnpsychexcel.com/start/` as the Instagram/TikTok bio link. It is a mobile-first link hub for the Starter Library, Accelerator and paid resources.
