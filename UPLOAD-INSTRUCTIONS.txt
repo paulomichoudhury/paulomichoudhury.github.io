@@ -1,0 +1,6 @@
+PsychExcel website blog update patch
+
+Upload all files in this folder to the ROOT of the GitHub Pages repository.
+Choose replace/overwrite when GitHub shows existing files with the same names.
+This patch adds 33 student guide pages and updates the homepage, Learn page, syllabus/Paper/IA/concepts hubs, and sitemap.
+It does NOT contain or replace /start/, assets, CNAME, DNS/email settings, or any Google verification file.
