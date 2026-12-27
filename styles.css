@@ -39,3 +39,12 @@
 .linkhub-footer>a{font-family:'DM Serif Display',Georgia,serif;font-size:1.12rem;color:var(--ink);font-weight:400}
 .linkhub-footer p{font-size:.72rem;line-height:1.45;color:#71807a;max-width:540px;margin:14px auto 0}
 @media(max-width:520px){.linkhub-shell{width:min(100% - 22px,680px);padding-top:24px}.linkhub-profile{gap:14px}.linkhub-avatar{width:82px;height:82px;border-radius:24px}.linkhub-profile-copy h1{font-size:1.82rem}.linkhub-kicker{font-size:.64rem}.linkhub-handle{font-size:.9rem}.linkhub-socials{margin:15px 0 28px}.linkhub-card{grid-template-columns:66px 1fr auto;gap:13px;border-radius:21px;padding:12px 13px 12px 12px}.linkhub-card img,.linkhub-icon{width:66px;height:66px;border-radius:15px}.linkhub-card-copy strong{font-size:1.06rem}.linkhub-card-copy>span:last-child:not(.linkhub-label){font-size:.78rem}.linkhub-arrow{font-size:1.25rem}.linkhub-intro h2{font-size:1.48rem}}
+
+/* Analytics consent, visually consistent with the site's existing palette. */
+.px-consent[hidden]{display:none!important}
+.px-consent{position:fixed;z-index:1000;inset:auto 16px 16px 16px;margin:auto;max-width:760px;display:flex;align-items:center;gap:20px;padding:18px 20px;background:#fffdfa;color:#142b27;border:1px solid #b9cfbd;border-radius:14px;box-shadow:0 6px 28px rgba(20,43,39,.2);font:inherit;font-size:14px;text-align:left}
+.px-consent-copy{flex:1;min-width:0}.px-consent-copy strong{font-size:16px}.px-consent-copy p{margin:6px 0 0;line-height:1.55}.px-consent-copy a{color:#245748;text-decoration:underline}
+.px-consent-actions{display:flex;flex-direction:column;gap:8px;flex-shrink:0}.px-consent-actions button{background:#142b27;color:#fffdfa;border:1px solid #142b27;border-radius:8px;padding:10px 14px;font:inherit;font-weight:600;cursor:pointer;min-height:44px}
+.px-consent-actions button:focus-visible,.px-consent-settings:focus-visible{outline:2px solid #7d9e87;outline-offset:3px}
+.px-consent-settings{display:inline-block;background:transparent;color:inherit;border:0;text-decoration:underline;padding:10px 0;font:inherit;font-size:13px;cursor:pointer}
+@media(max-width:600px){.px-consent{flex-direction:column;align-items:stretch;inset:auto 10px 10px 10px;padding:14px;gap:12px}.px-consent-actions{flex-direction:row}.px-consent-actions button{flex:1;padding:10px 6px}}
